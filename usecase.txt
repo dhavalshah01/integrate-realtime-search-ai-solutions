@@ -1,0 +1,4 @@
+
+a new bing grounding service is in private preview that supports API endpoints and MCP to intergrate real time search into your AI solutions.  Important: doesn't require Agent Service
+
+
